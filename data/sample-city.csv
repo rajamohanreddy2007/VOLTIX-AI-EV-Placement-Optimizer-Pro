@@ -1,0 +1,41 @@
+# Problem Statement No. 78: Electric Vehicle Charging Station Placement Optimizer
+# Sample City Configuration & Dataset
+
+[CONFIG]
+radius, 5.0
+limit, 3
+budget, 100.0
+traffic_weight, 0.6
+pop_weight, 0.4
+redundancy_penalty, 0.25
+
+[STATIONS]
+# id, name, x, y, capacity, radius
+S1, Pedda Mavallinagar Station, 3.0, 4.0, 220, 5.0
+S2, Gandhi Nagar Station, 7.0, 3.0, 220, 5.0
+
+[DEMAND_POINTS]
+# id, zoneId, name, x, y, traffic, population
+DP01, Z1, Pedda Mavalli Chowk, 2.8, 3.8, 820, 14500
+DP02, Z1, Mavalli Market Gate, 3.5, 4.5, 650, 11200
+DP03, Z2, Gandhi Nagar Main Road, 6.8, 3.2, 790, 16800
+DP04, Z2, Gandhi Circle Commercial, 7.5, 2.6, 910, 19200
+DP05, Z3, Central Railway Junction, 12.0, 8.5, 1250, 28000
+DP06, Z3, Metro Terminal Hub, 13.2, 9.0, 1100, 23500
+DP07, Z4, IT Tech Park Corridor, 15.0, 4.0, 1400, 31000
+DP08, Z4, Software Enclave East, 16.5, 5.2, 980, 22000
+DP09, Z5, North University Campus, 4.0, 11.5, 540, 18500
+DP10, Z5, Science City Boulevard, 5.5, 12.8, 620, 15200
+DP11, Z6, Old Fort Heritage District, 8.5, 8.0, 710, 21000
+DP12, Z6, Craft Bazaar & Bus Stand, 9.2, 7.2, 860, 24500
+DP13, Z7, Southern Industrial Ring, 11.0, 1.5, 950, 13000
+DP14, Z7, Logistics Park Zone 7, 12.8, 2.2, 880, 11500
+
+[CANDIDATES]
+# id, name, x, y, capacity, radius, estimatedCost
+C1, Central Junction Hub, 12.5, 8.8, 240, 5.0, 28.5
+C2, Tech Park Gateway, 15.8, 4.5, 260, 5.0, 32.0
+C3, University Campus Gate, 4.8, 12.0, 200, 5.0, 22.0
+C4, Old Town Transit Point, 8.8, 7.5, 220, 5.0, 25.0
+C5, Southern Ring Road Complex, 11.8, 1.8, 220, 5.0, 24.0
+C6, West Riverfront Park, 1.5, 8.0, 180, 5.0, 20.0
